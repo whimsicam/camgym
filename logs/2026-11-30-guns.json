@@ -1,0 +1,124 @@
+{
+  "data": "2026-11-30",
+  "sessione": "guns",
+  "versione_programma": "1.1",
+  "inizio": "2026-11-30T20:44:08+01:00",
+  "fine": "2026-11-30T21:54:32+01:00",
+  "durata_min": 70,
+  "energia": null,
+  "note": "",
+  "esercizi": [
+    {
+      "id": "curl-manubri",
+      "previsto": "curl-manubri",
+      "fatto": true,
+      "serie": [
+        {
+          "kg": 12,
+          "rip": 10,
+          "rir": 2
+        },
+        {
+          "kg": 12,
+          "rip": 8,
+          "rir": 2
+        },
+        {
+          "kg": 12,
+          "rip": 6,
+          "rir": 1
+        }
+      ],
+      "note": "Ho fatto una quarta serie da 6 rip con 12kg. Da mettere l’opzione per aggiungere una serie "
+    },
+    {
+      "id": "overhead-cavo",
+      "previsto": "overhead-cavo",
+      "fatto": false,
+      "serie": [],
+      "note": ""
+    },
+    {
+      "id": "curl-scott",
+      "previsto": "curl-scott",
+      "fatto": false,
+      "serie": [],
+      "note": ""
+    },
+    {
+      "id": "pushdown-barra",
+      "previsto": "pushdown-barra",
+      "fatto": false,
+      "serie": [],
+      "note": ""
+    },
+    {
+      "id": "curl-inclinata",
+      "previsto": "curl-inclinata",
+      "fatto": false,
+      "serie": [
+        {
+          "kg": 8,
+          "rip": 10,
+          "rir": 2
+        },
+        {
+          "kg": 8,
+          "rip": 10,
+          "rir": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "estensione-manubrio-testa",
+      "previsto": "estensione-manubrio-testa",
+      "fatto": false,
+      "serie": [
+        {
+          "kg": 8,
+          "rip": 10,
+          "rir": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "hammer-curl",
+      "previsto": "hammer-curl",
+      "fatto": true,
+      "serie": [
+        {
+          "kg": 8,
+          "rip": 8,
+          "rir": 2
+        },
+        {
+          "kg": 8,
+          "rip": 10,
+          "rir": 2
+        },
+        {
+          "kg": 8,
+          "rip": 10,
+          "rir": 2
+        }
+      ],
+      "note": "Ho fatto una quarta serie da 10 rep con 8kg"
+    },
+    {
+      "id": "alzate-laterali",
+      "previsto": "alzate-laterali",
+      "fatto": false,
+      "serie": [],
+      "note": ""
+    },
+    {
+      "id": "crunch-declinato",
+      "previsto": "crunch-declinato",
+      "fatto": false,
+      "serie": [],
+      "note": ""
+    }
+  ]
+}
