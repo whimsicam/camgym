@@ -30,7 +30,7 @@ Monocromatico, stile "strumento di misura": nessun colore oltre a questa palette
 - Liste come tabelle: righe separate da linee sottili `--line`; la riga attiva/prossima in grassetto.
 - Toggle a pillola: ON = pillola `--ink` con scritta "ON" chiara e pallino chiaro; OFF = contorno `--ink` con scritta "OFF".
 - Stepper con − e + cerchiati a contorno sottile.
-- Ogni sessione ha un piccolo **disegno a linee** (stroke 1 px, solo `--ink`) nella sua card: Armor uno scudo, Roots radici, Guns un manubrio, Wings due ali, Breathe un'onda.
+- Ogni sessione ha un piccolo **disegno a linee** (stroke 1 px, solo `--ink`) nella sua card: Armor uno scudo, Roots radici, Guns un manubrio, Wings due ali, Breathe un'onda, Casa X e Casa Y una casetta con la lettera.
 - Indicatori di avanzamento solo come anelli a contorno sottile (nessuna barra colorata).
 
 ### Anelli settimanali (Home)
@@ -47,6 +47,7 @@ Nella vista Sessione, al posto della progress bar, un solo anello piccolo con la
 index.html            app (unica pagina, viste gestite in JS)
 app.js, style.css     logica e stile
 programma.json        programma in vigore (fonte unica, aggiornata da Claude)
+programmi/            programmi messi da parte (es. v1.1 della Fit In durante l'allenamento a casa), non letti dall'app
 manifest.webmanifest  nome "CAM Gym", display standalone, icone
 sw.js                 service worker: cache dei file statici; programma.json network-first
 icons/                icone 180/192/512 px
